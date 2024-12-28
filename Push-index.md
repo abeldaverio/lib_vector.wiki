@@ -12,6 +12,6 @@ array = push_index_vector(array, 2, &to_push);
 
 // also works on out of range index
 array = push_index_vector(array, 7, &to_push);
-// the values between will w=be filled with zeros
+// the values between will be filled with zeros
 // array is [1, 2, 4, 3, 0, 0, 0, 4]
 ```
