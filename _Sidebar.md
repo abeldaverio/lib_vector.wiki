@@ -5,6 +5,6 @@
 - [push index](https://github.com/abeldaverio/lib_vector/wiki/Push-index)
 
 [**Pop functions**](https://github.com/abeldaverio/lib_vector/wiki/Pop-functions)
-- pop back
-- pop front
-- pop index
+- [pop back](https://github.com/abeldaverio/lib_vector/wiki/Pop-back)
+- [pop front](https://github.com/abeldaverio/lib_vector/wiki/Pop-front)
+- [pop index](https://github.com/abeldaverio/lib_vector/wiki/Pop-index)
